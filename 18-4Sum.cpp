@@ -22,7 +22,7 @@ if(j>i+1 && nums[j]==nums[j-1])
               while(k<l && l<nums.size() )
               {
 
-                long long sum=(long long)(nums[i]+nums[j]+nums[k]+nums[l]);
+                long long sum=(long long)nums[i]+nums[j]+nums[k]+nums[l];
                 if(sum==target)
                 {
                 p.push_back({nums[i],nums[j],nums[k],nums[l]});
