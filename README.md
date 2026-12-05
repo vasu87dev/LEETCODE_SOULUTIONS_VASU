@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Ordered Set
 |  |
@@ -404,4 +406,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
