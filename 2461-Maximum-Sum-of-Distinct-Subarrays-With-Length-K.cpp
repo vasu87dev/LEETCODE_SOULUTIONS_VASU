@@ -1,47 +1,48 @@
+
 class Solution {
 public:
     long long maximumSubarraySum(vector<int>& nums, int k) {
-long long sum=0;
 
-unordered_map<int,int>hash;
-long long maxi=0;
-int l=0;
-int s=0;
-while(l<nums.size())
-{
-    hash[nums[l]]++;
-    sum=sum+nums[l];
-    if(l-s+1==k)
-    {
-        
+        vector<int> hash(100001, 0);
 
-                    
-             if(hash.size()==k)
-             {
-                maxi=max(maxi,sum);
-                
-                
-                    hash.erase(nums[s]);
-                
+        long long sum = 0;
+        long long maxi = 0;
+        int count = 0;
 
-                sum=sum-nums[s];
-                s++;
+        int i = 0;
+        int j = 0;
 
-             }
-             else
-             {
-                             sum=sum-nums[s];
-                             hash[nums[s]]--;
-                             if(hash[nums[s]]==0)
-                             {
-                    hash.erase(nums[s]);
-                             }
-                s++;
-             }
+        while (j < nums.size()) {
 
-    }
-    l++;
-}
+            // Add incoming element
+            if (hash[nums[j]] == 0) {
+                count++;
+            }
+
+            hash[nums[j]]++;
+            sum += nums[j];
+
+            // Maintain window size k
+            if (j - i + 1 > k) {
+
+                hash[nums[i]]--;
+                sum -= nums[i];
+
+                if (hash[nums[i]] == 0) {
+                    count--;
+                }
+
+                i++;
+            }
+
+            // Check valid window
+            if (j - i + 1 == k && count == k) {
+                maxi = max(maxi, sum);
+            }
+
+            j++;
+        }
+
         return maxi;
     }
 };
