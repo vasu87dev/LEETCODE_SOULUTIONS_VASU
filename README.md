@@ -423,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
@@ -440,4 +441,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2301-match-substring-after-replacement) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
