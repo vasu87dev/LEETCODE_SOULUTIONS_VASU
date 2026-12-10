@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2301-match-substring-after-replacement) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2390-removing-stars-from-a-string](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2390-removing-stars-from-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2390-removing-stars-from-a-string](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Ordered Set
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
+| [2390-removing-stars-from-a-string](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
