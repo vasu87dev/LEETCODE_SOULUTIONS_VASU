@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1202-smallest-string-with-swaps](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1202-smallest-string-with-swaps) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
