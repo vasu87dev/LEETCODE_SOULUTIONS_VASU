@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [0721-accounts-merge](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0721-accounts-merge) |
 | [0904-fruit-into-baskets](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0930-binary-subarrays-with-sum) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
+| [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
