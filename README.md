@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0560-subarray-sum-equals-k) |
 | [0721-accounts-merge](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0721-accounts-merge) |
 | [0771-jewels-and-stones](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0771-jewels-and-stones) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
+| [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0542-01-matrix](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0643-maximum-average-subarray-i) |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
+| [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1021-remove-outermost-parentheses) |
@@ -469,4 +472,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
