@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0503-next-greater-element-ii) |
@@ -492,9 +494,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1673-find-the-most-competitive-subsequence) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
