@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0349-intersection-of-two-arrays) |
+| [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [0485-max-consecutive-ones](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0349-intersection-of-two-arrays) |
+| [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [1004-max-consecutive-ones-iii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1004-max-consecutive-ones-iii) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1631-path-with-minimum-effort](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1631-path-with-minimum-effort) |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Bracket Sequences
 |  |
@@ -471,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
+| [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0682-baseball-game) |
@@ -511,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
+| [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0739-daily-temperatures) |
