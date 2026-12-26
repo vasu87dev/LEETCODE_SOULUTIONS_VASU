@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0672-bulb-switcher-ii) |
 | [1406-stone-game-iii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/1406-stone-game-iii) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0257-binary-tree-paths) |
 | [0547-number-of-provinces](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -468,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0672-bulb-switcher-ii) |
 ## Quicksort
 |  |
 | ------- |
