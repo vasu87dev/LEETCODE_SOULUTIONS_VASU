@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0130-surrounded-regions) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
@@ -498,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
