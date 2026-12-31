@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0022-generate-parentheses](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0022-generate-parentheses) |
+| [0224-basic-calculator](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0290-word-pattern) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0202-happy-number) |
+| [0224-basic-calculator](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
 | [0672-bulb-switcher-ii](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0672-bulb-switcher-ii) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0224-basic-calculator) |
 | [0486-predict-the-winner](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
@@ -506,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0225-implement-stack-using-queues) |
 | [0456-132-pattern](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vasu87dev/LEETCODE_SOULUTIONS_VASU/tree/master/0496-next-greater-element-i) |
